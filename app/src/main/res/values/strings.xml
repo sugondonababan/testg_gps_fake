@@ -1,0 +1,32 @@
+<resources>
+    <string name="app_name">TestG</string>
+
+    <string name="search_hint">Cari alamat atau tempat</string>
+    <string name="search">Cari</string>
+    <string name="clear">Hapus teks</string>
+    <string name="pin_description">Titik lokasi terpilih</string>
+    <string name="resolving_address">Mencari alamat…</string>
+    <string name="unknown_address">Alamat tidak diketahui</string>
+    <string name="running_at">Lokasi palsu aktif di %1$.5f, %2$.5f</string>
+    <string name="map_attribution">© Stadia Maps, © OpenMapTiles © OpenStreetMap contributors</string>
+
+    <string name="action_start">Mulai</string>
+    <string name="action_stop">Berhenti</string>
+    <string name="save_favorite">Simpan favorit</string>
+    <string name="favorites">Lokasi favorit</string>
+    <string name="favorites_empty">Belum ada lokasi tersimpan. Pin sebuah titik lalu tekan tombol bintang.</string>
+    <string name="favorite_name">Nama lokasi</string>
+    <string name="save">Simpan</string>
+    <string name="cancel">Batal</string>
+    <string name="delete">Hapus</string>
+    <string name="close">Tutup</string>
+
+    <string name="mock_error_title">Tidak bisa memalsukan lokasi</string>
+    <string name="mock_error_not_selected">Aplikasi ini belum dipilih sebagai aplikasi lokasi palsu.\n\nBuka Opsi Pengembang → \"Select mock location app\", lalu pilih TestG.</string>
+    <string name="mock_error_no_provider">Perangkat ini menolak semua penyedia lokasi uji. Pastikan Opsi Pengembang aktif dan layanan lokasi menyala.</string>
+    <string name="open_developer_options">Buka Opsi Pengembang</string>
+
+    <string name="notif_channel_name">Lokasi palsu</string>
+    <string name="notif_title">Lokasi palsu aktif</string>
+    <string name="notif_text">%1$.5f, %2$.5f</string>
+</resources>
